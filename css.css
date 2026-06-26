@@ -2,12 +2,16 @@
     margin: 0;
     padding: 0;
     outline: 1px solid;
-    width: 3em;
-    height: 3em;
-    flex-shrink: 0;
     background-color: white;
 }
 
 .container {
     display: flex;
+    height: 960px;
+    width: 960px;
+    border: 5px solid red;
+}
+
+button {
+    margin: 10px;
 }
