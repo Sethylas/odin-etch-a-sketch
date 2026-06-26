@@ -5,6 +5,7 @@
     width: 3em;
     height: 3em;
     flex-shrink: 0;
+    background-color: white;
 }
 
 .container {
