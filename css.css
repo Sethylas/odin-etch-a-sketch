@@ -1,7 +1,10 @@
 .container div {
     margin: 0;
     padding: 0;
-    border: 1px, solid, black;
+    outline: 1px solid;
+    width: 3em;
+    height: 3em;
+    flex-shrink: 0;
 }
 
 .container {
