@@ -1,5 +1,5 @@
 const container = document.querySelector(".container");
-const containerMaxWidth = 960;
+const CONTAINER_MAX_WIDTH = 960;
 
 function createGrid(gridDimensions = 16) {
     container.replaceChildren();
@@ -12,20 +12,22 @@ function createGrid(gridDimensions = 16) {
         for (let j = 0; j < gridDimensions; j++) {
             let innerDiv = document.createElement("div");
             innerDiv.classList.add("grid")
-            innerDiv.style.width = `${containerMaxWidth / gridDimensions}px`;
-            innerDiv.style.height = `${containerMaxWidth / gridDimensions}px`;
+            innerDiv.style.width = `${CONTAINER_MAX_WIDTH / gridDimensions}px`;
+            innerDiv.style.height = `${CONTAINER_MAX_WIDTH / gridDimensions}px`;
             gridRow.appendChild(innerDiv);
         }
     }
 }
 
-createGrid();
+function getRandomInt(max) {
+    return Math.floor(Math.random() * max)
+}
 
 const grid = document.querySelector(".grid");
 
 container.addEventListener('mouseover', () => {
     if (event.target.classList.contains('grid')) {
-        event.target.style.backgroundColor = "black";
+        event.target.style.backgroundColor = `rgb(${getRandomInt(255)} ${getRandomInt(255)} ${getRandomInt(255)})`;
     }
 }
 )
@@ -49,3 +51,5 @@ button.addEventListener('click', () => {
 
     createGrid(gridChoice);
 })
+
+createGrid();
